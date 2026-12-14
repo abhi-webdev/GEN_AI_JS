@@ -1,0 +1,19 @@
+WORK FROM HOME POLICY
+
+Policy ID: HR-002
+Department: Human Resources
+
+Employees can work from home for a maximum of
+2 days per week.
+
+Employees must receive approval from their reporting
+manager before working remotely.
+
+Employees on probation are not eligible for regular
+work-from-home benefits.
+
+Remote employees must be available during core
+working hours from 10 AM to 4 PM.
+
+Work-from-home requests must be submitted at least
+24 hours in advance.

@@ -1,0 +1,20 @@
+INFORMATION SECURITY POLICY
+
+Policy ID: IT-001
+Department: Information Technology
+
+Employees must use multi-factor authentication for
+all company accounts.
+
+Company passwords must not be shared with anyone.
+
+Employees must report suspicious emails to the
+IT security department.
+
+Company laptops must use approved antivirus software.
+
+Confidential customer information must not be
+uploaded to unauthorized external platforms.
+
+Access to employee records is restricted according
+to role-based permissions.
